@@ -1,0 +1,5 @@
+/rp-content/uploads/*
+  X-Content-Type-Options: nosniff
+  Content-Security-Policy: script-src 'none'; object-src 'none'; base-uri 'none'
+/feed/*
+  Content-Type: application/rss+xml; charset=UTF-8

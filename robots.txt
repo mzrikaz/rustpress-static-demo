@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /rp-admin/
+Allow: /rp-admin/admin-ajax.php
+Disallow: /rp-login
+Disallow: /?s=
+Disallow: /search/
+
+Sitemap: https://mzrikaz.github.io/rustpress-static-demo/sitemap.xml
+# AI-readable summary of this site: https://mzrikaz.github.io/rustpress-static-demo/llms.txt
